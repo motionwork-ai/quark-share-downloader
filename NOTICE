@@ -1,0 +1,17 @@
+Quark Share Downloader
+Copyright (c) 2026 MotionWork
+
+Attribution
+-----------
+The H5 preview direct-link approach implemented by this project follows the
+public qaiu/netdisk-fast-download pull request #298:
+https://github.com/qaiu/netdisk-fast-download/pull/298
+
+The upstream qaiu/netdisk-fast-download project is distributed under the MIT
+License. This notice preserves attribution for the referenced approach and
+any adapted implementation details. The upstream project and its contributors
+do not endorse this independent CLI.
+
+License
+-------
+This repository is distributed under the MIT License. See LICENSE.
